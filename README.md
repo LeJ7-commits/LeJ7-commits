@@ -1,7 +1,9 @@
 ## Hi, Jay Le here
 
-I build data and ML systems on the cloud with an emphasis on reproducible pipelines, scalable feature engineering, and uncertainty-aware models.  
-My work sits at the intersection of **data engineering platforms**, **applied machine learning**, and **cloud-native analytics**.
+Data engineer at **Viaplay** in Stockholm. I build data-quality platforms, Airflow and dbt pipelines, and AI agents on production data.
+I catch bad data before anyone downstream sees it.
+
+Website: https://lej7-commits.github.io/profile/
 
 ---
 
@@ -9,21 +11,36 @@ My work sits at the intersection of **data engineering platforms**, **applied ma
 
 | Domain | Tools |
 |---|---|
-| **Languages** | Python · SQL · PySpark · R |
-| **Cloud & Data** | AWS · GCP · Databricks |
-| **ML / Statistics** | PyTorch · TensorFlow · scikit-learn |
-| **Analytics** | Power BI · Tableau · Matplotlib · GGPlot2 |
-| **Tooling** | Git · Docker · Terraform · REST APIs |
+| **Languages** | Python · PostgreSQL · T-SQL · TypeScript · R |
+| **Pipelines** | Airflow · dbt · Meltano |
+| **Cloud** | AWS (S3, Redshift, Glue, Lambda, Step Functions) · Azure (Data Factory, Blob, SQL) · GCP (BigQuery, Vertex AI) |
+| **Lakehouse** | Databricks · Delta Lake · Structured Streaming · PySpark |
+| **AI agents** | LangGraph · OpenAI SDK · Nebius Token Factory · Tavily · MCP |
+| **Infrastructure** | Terraform · Docker · GitHub Actions · GitLab |
+
+**Certifications:** AWS Solutions Architect Associate · Databricks Data Engineer Associate · Nebius Agentic AI Builder
 
 ---
 
 ## Current Focus
-- Curious case of Double Descent in Deep Networks → [repo](https://github.com/LeJ7-commits/double-descent-overparameterized-mlps)
-- Prepping for a data engineering role starting August 2026
+- **Viaplay** (Aug 2026 to present): ad-sales and content data for a Nordic streamer. Automated data-quality monitoring on the core ad-sales tables, a PostgreSQL v2 cutover, and an MCP server that lets non-engineers ask video-performance questions in plain language.
+- **Silko Labs**, co-founder: applied AI for businesses in Uzbekistan → [site](https://lej7-commits.github.io/silko-labs/)
 
 ---
 
 ## Selected Projects
+
+### Unified Probabilistic Validation (master's thesis, with EnBW)
+*One GREEN, YELLOW or RED call for every probabilistic energy forecast.*
+
+- Validation framework for probabilistic energy-market models, built at Lund University with Energy Quant Solutions Sweden and EnBW Group
+- Caught a solar model that had 91.4% coverage and was still miscalibrated
+- 451 tests, AI-written report cards and a live demo
+
+Repo: https://github.com/LeJ7-commits/unified-probabilistic-validation  
+Live demo: https://unified-probabilistic-validation.streamlit.app
+
+---
 
 ### 🌿 Daun — Carbon-Aware AI Prompting
 *Quantifying the ecological footprint of your AI, in real time, where you actually type.*
@@ -64,7 +81,15 @@ Repo: https://github.com/LeJ7-commits/clickstream-streaming-lakehouse
 
 ---
 
+### Double Descent in Overparameterized MLPs
+*A case study of the double-descent curve in deep networks.*
+
+Repo: https://github.com/LeJ7-commits/double-descent-overparameterized-mlps
+
+---
+
 ## Contact
 
+- Website: https://lej7-commits.github.io/profile/
 - LinkedIn: https://www.linkedin.com/in/jiayangle
 - Email: jiayangle@gmail.com
