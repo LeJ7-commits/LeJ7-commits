@@ -1,6 +1,6 @@
 ## Hi, Jay Le here
 
-Data engineer at **Viaplay** in Stockholm. I build data-quality platforms, Airflow and dbt pipelines, AI agents & catch bad data before anyone downstream sees it.
+Data engineer at Viaplay in Stockholm. I build data-quality platforms, Airflow and dbt pipelines, AI agents & catch bad data before anyone downstream sees it.
 
 Website: https://lej7-commits.github.io/profile/
 
