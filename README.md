@@ -23,7 +23,7 @@ Website: https://lej7-commits.github.io/profile/
 
 ## Current Focus
 - **Viaplay** (Aug 2026 to present): ad-sales and content data for a Nordic streamer. Automated data-quality monitoring on the core ad-sales tables, a PostgreSQL v2 cutover, and an MCP server that lets non-engineers ask video-performance questions in plain language.
-- **Silko Labs**, co-founder: applied AI for businesses in Uzbekistan → [site](https://lej7-commits.github.io/silko-labs/)
+- stealth startup in 2027
 
 ---
 
